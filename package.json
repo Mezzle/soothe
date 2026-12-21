@@ -33,7 +33,7 @@
     "electron-builder": "^26.18.0",
     "fallow": "^3.35.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.3.7"
   },
   "build": {
     "appId": "dev.soothe.console",
